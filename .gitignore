@@ -1,0 +1,6 @@
+node_modules/
+dist/
+output/
+.playwright-mcp/
+catan-master-started.png
+.DS_Store

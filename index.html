@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="/assets/terrain-atlas.png" />
+    <title>CATAN 3D Board Game</title>
+  </head>
+  <body>
+    <div id="app">
+      <aside class="sidebar">
+        <header class="brand">
+          <p>CATAN 3D</p>
+          <span id="connection-status">连接中</span>
+        </header>
+
+        <section id="lobby-panel" class="panel"></section>
+        <section id="room-panel" class="panel"></section>
+        <section id="turn-panel" class="panel"></section>
+        <section id="resources-panel" class="panel"></section>
+        <section id="actions-panel" class="panel"></section>
+        <section id="log-panel" class="panel"></section>
+      </aside>
+
+      <main class="stage">
+        <div id="board-stage" aria-label="3D CATAN board"></div>
+        <div id="toast" role="status"></div>
+      </main>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
